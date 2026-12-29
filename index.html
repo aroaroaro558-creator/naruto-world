@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ku" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NARUTO WORLD — a bilingual Kurdish and English fan encyclopedia about the shinobi world.">
+<title>NARUTO WORLD</title>
+<style>
+:root{--bg:#090b10;--panel:#121722;--panel2:#171e2b;--text:#f5f6fa;--muted:#a8b0bf;--orange:#ff7a1a;--red:#d94336;--line:#273142}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#25150f 0,transparent 32%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#090b10eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:1px;font-size:1.15rem}.brand b{color:var(--orange)}nav{display:flex;gap:22px;color:var(--muted);font-size:.94rem}nav a:hover{color:var(--orange)}.actions{display:flex;gap:9px;align-items:center}
+.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:9px 14px;border-radius:10px;cursor:pointer}.btn.primary{background:linear-gradient(135deg,var(--orange),var(--red));border:0;font-weight:750}.btn:hover{transform:translateY(-1px)}
+.hero{padding:76px 0 64px;min-height:440px;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}.eyebrow{color:var(--orange);font-weight:800;letter-spacing:2px;font-size:.8rem}.hero h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:.98;margin:14px 0}.hero h1 span{color:var(--orange)}.hero p{color:var(--muted);font-size:1.08rem;max-width:570px;line-height:1.8}.hero-art{min-height:290px;border:1px solid #58301e;border-radius:26px;background:radial-gradient(circle at 50% 40%,#ff8b2a55,transparent 36%),linear-gradient(145deg,#27170f,#101521 68%);display:grid;place-items:center;position:relative;overflow:hidden}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ff8b2a44;border-radius:50%;width:240px;height:240px}.hero-art:after{width:330px;height:330px}.seal{font-size:5rem;z-index:1;filter:drop-shadow(0 0 25px #ff7a1a88)}.hero-art small{position:absolute;bottom:22px;color:#e8b18a;letter-spacing:4px}
+section{padding:34px 0 48px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:20px}.section-head h2{font-size:1.8rem;margin:0}.section-head p{margin:6px 0 0;color:var(--muted)}.tools{display:flex;gap:10px;flex-wrap:wrap}.search{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);min-width:220px;outline:none}.search:focus{border-color:var(--orange)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#a95428}.avatar{height:142px;display:grid;place-items:center;background:radial-gradient(circle,#ff8b2a33,transparent 55%),linear-gradient(135deg,#25202a,#111722);font-size:3rem}.card-body{padding:14px}.card h3{margin:0 0 5px}.tag{font-size:.76rem;color:var(--orange);font-weight:750}.card p{margin:8px 0 0;color:var(--muted);font-size:.9rem;line-height:1.6}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.feature .ico{font-size:1.7rem}.feature h3{margin:10px 0 5px}.feature p{margin:0;color:var(--muted);line-height:1.7}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.88rem}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.empty{color:var(--muted);padding:24px;text-align:center;display:none}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding:52px 0}.hero-art{min-height:220px}.grid{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:480px){.grid{grid-template-columns:1fr 1fr;gap:9px}.avatar{height:105px}.card-body{padding:10px}.card p{font-size:.82rem}.feature-grid{grid-template-columns:1fr}.brand{font-size:1rem}.btn{padding:8px 10px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><b>✦</b> NARUTO WORLD</a>
+<nav><a href="#home" data-ku="سەرەتا" data-en="Home">سەرەتا</a><a href="#characters" data-ku="کارەکتەرەکان" data-en="Characters">کارەکتەرەکان</a><a href="#world" data-ku="جیهان" data-en="World">جیهان</a><a href="#about" data-ku="دەربارە" data-en="About">دەربارە</a></nav>
+<div class="actions"><button class="btn" id="lang">EN</button><a class="btn primary" href="#characters" data-ku="دەستپێبکە" data-en="Explore">دەستپێبکە</a></div>
+</div></header>
+<main>
+<div class="wrap hero" id="home">
+<div><div class="eyebrow" data-ku="جیهانی شینۆبییەکان" data-en="THE SHINOBI UNIVERSE">جیهانی شینۆبییەکان</div>
+<h1>NARUTO<br><span>WORLD</span></h1>
+<p data-ku="بەخێربێیت بۆ جیهانی ناروتۆ؛ شوێنێک بۆ ناسینی کارەکتەرەکان، هێزەکان و گوندەکانی جیهانی شینۆبی." data-en="Welcome to the world of Naruto — explore its characters, abilities, villages and the stories of the shinobi.">بەخێربێیت بۆ جیهانی ناروتۆ؛ شوێنێک بۆ ناسینی کارەکتەرەکان، هێزەکان و گوندەکانی جیهانی شینۆبی.</p>
+<a class="btn primary" href="#characters" data-ku="بینینی کارەکتەرەکان ←" data-en="Discover characters →">بینینی کارەکتەرەکان ←</a></div>
+<div class="hero-art"><div class="seal">うずまき</div><small>WILL OF FIRE • 忍</small></div>
+</div>
+<section class="wrap" id="characters">
+<div class="section-head"><div><div class="eyebrow">DATABASE</div><h2 data-ku="کارەکتەرەکان" data-en="Featured Characters">کارەکتەرەکان</h2><p data-ku="بەدوای کارەکتەری دڵخوازتدا بگەڕێ." data-en="Search for your favorite shinobi.">بەدوای کارەکتەری دڵخوازتدا بگەڕێ.</p></div>
+<div class="tools"><input class="search" id="search" placeholder="گەڕان / Search..." aria-label="Search characters"></div></div>
+<div class="grid" id="cards"></div><div class="empty" id="empty" data-ku="هیچ کارەکتەرێک نەدۆزرایەوە." data-en="No characters found.">هیچ کارەکتەرێک نەدۆزرایەوە.</div>
+</section>
+<section class="wrap" id="world"><div class="section-head"><div><div class="eyebrow">EXPLORE</div><h2 data-ku="جیهانی شینۆبی" data-en="Shinobi World">جیهانی شینۆبی</h2></div></div>
+<div class="feature-grid">
+<article class="feature"><div class="ico">🏯</div><h3 data-ku="گوندەکان" data-en="Hidden Villages">گوندەکان</h3><p data-ku="کۆنۆها، سونا، کیری، کۆمو و ئیوە؛ گوندە سەرەکییەکانی جیهانی ناروتۆ." data-en="Konoha, Suna, Kiri, Kumo and Iwa — the major hidden villages.">کۆنۆها، سونا، کیری، کۆمو و ئیوە؛ گوندە سەرەکییەکانی جیهانی ناروتۆ.</p></article>
+<article class="feature"><div class="ico">🔥</div><h3 data-ku="تواناکان" data-en="Abilities">تواناکان</h3><p data-ku="جۆتسو، کێکێی گێنکای و شێوازە جیاوازەکانی شەڕ." data-en="Jutsu, kekkei genkai and distinctive shinobi techniques.">جۆتسو، کێکێی گێنکای و شێوازە جیاوازەکانی شەڕ.</p></article>
+<article class="feature"><div class="ico">☁️</div><h3 data-ku="ئاکاتسوکی" data-en="Akatsuki">ئاکاتسوکی</h3><p data-ku="ناسین و مێژووی ڕێکخراوە نهێنییەکە." data-en="Discover the history and members of the mysterious organization.">ناسین و مێژووی ڕێکخراوە نهێنییەکە.</p></article>
+</div></section>
+<section class="wrap" id="about"><div class="feature"><div class="eyebrow">ABOUT</div><h2 data-ku="دەربارەی NARUTO WORLD" data-en="About NARUTO WORLD">دەربارەی NARUTO WORLD</h2><p data-ku="ئەم ماڵپەڕە پڕۆژەیەکی فەنە بۆ خۆشەویستانی ناروتۆیە. ناوەڕۆکەکان بە کوردی و ئینگلیزی پێشکەش دەکرێن." data-en="This is a fan-made project for Naruto enthusiasts. Content is presented in Kurdish and English.">ئەم ماڵپەڕە پڕۆژەیەکی فەنە بۆ خۆشەویستانی ناروتۆیە. ناوەڕۆکەکان بە کوردی و ئینگلیزی پێشکەش دەکرێن.</p></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> NARUTO WORLD</span><span data-ku="پڕۆژەیەکی فەنە؛ پەیوەندی بە خاوەن مافی ناروتۆوە نییە." data-en="Fan project; not affiliated with the Naruto rights holders.">پڕۆژەیەکی فەنە؛ پەیوەندی بە خاوەن مافی ناروتۆوە نییە.</span></div></footer>
+<script>
+const people=[
+{name:"Naruto Uzumaki",ku:"ناروتۆ ئۆزوماکی",role:"Seventh Hokage",rk:"هۆکاگەی حەوتەم",icon:"🍥",desc:"The spirited ninja who dreams of becoming Hokage.",dk:"نینجایەکی پڕ وزە کە خەونی بوون بە هۆکاگەی هەیە."},
+{name:"Sasuke Uchiha",ku:"ساسکێ ئۆچیها",role:"Uchiha Survivor",rk:"ماوەی بنەماڵەی ئۆچیها",icon:"⚡",desc:"A talented shinobi from the Uchiha clan.",dk:"شینۆبییەکی بەهرەمەند لە بنەماڵەی ئۆچیها."},
+{name:"Sakura Haruno",ku:"ساکورا هارونۆ",role:"Medical Ninja",rk:"نینجای پزیشکی",icon:"🌸",desc:"A skilled medical ninja with remarkable strength.",dk:"نینجایەکی پزیشکی شارەزا بە هێزێکی بەرچاو."},
+{name:"Kakashi Hatake",ku:"کاکاشی هاتاکێ",role:"Copy Ninja",rk:"نینجای کۆپیکەر",icon:"📘",desc:"The legendary Copy Ninja and Team 7's teacher.",dk:"نینجای بەناوبانگی کۆپیکەر و مامۆستای تیمی ٧."},
+{name:"Itachi Uchiha",ku:"ئیتاچی ئۆچیها",role:"Uchiha Prodigy",rk:"بەهرەمەندی ئۆچیها",icon:"🐦‍⬛",desc:"A gifted shinobi surrounded by mystery.",dk:"شینۆبییەکی بەهرەمەند کە نهێنیی زۆری هەیە."},
+{name:"Madara Uchiha",ku:"مادارا ئۆچیها",role:"Legendary Shinobi",rk:"شینۆبیی ئەفسانەیی",icon:"🔥",desc:"One of the most renowned shinobi in history.",dk:"یەکێک لە بەناوبانگترین شینۆبییەکانی مێژوو."},
+{name:"Minato Namikaze",ku:"میناتۆ نامیکازێ",role:"Fourth Hokage",rk:"هۆکاگەی چوارەم",icon:"🌩️",desc:"Known as the Yellow Flash of the Leaf.",dk:"بە فلاشە زەردەکەی کۆنۆها ناسراوە."},
+{name:"Shikamaru Nara",ku:"شیکامارۆ نارا",role:"Strategist",rk:"پلاندانەر",icon:"♟️",desc:"A brilliant strategist with a calm mind.",dk:"پلاندانەرێکی زیرەک بە مێشکێکی ئارام."}
+];
+let language="ku";
+const cards=document.getElementById("cards"), search=document.getElementById("search");
+function render(){const q=search.value.toLowerCase();const found=people.filter(p=>(p.name+" "+p.ku+" "+p.role+" "+p.rk).toLowerCase().includes(q));cards.innerHTML=found.map(p=>`<article class="card"><div class="avatar">${p.icon}</div><div class="card-body"><div class="tag">${language==="ku"?p.rk:p.role}</div><h3>${language==="ku"?p.ku:p.name}</h3><p>${language==="ku"?p.dk:p.desc}</p></div></article>`).join("");document.getElementById("empty").style.display=found.length?"none":"block";}
+function setLang(){document.documentElement.lang=language;document.documentElement.dir=language==="ku"?"rtl":"ltr";document.querySelectorAll("[data-ku]").forEach(el=>el.textContent=el.dataset[language]);document.getElementById("lang").textContent=language==="ku"?"EN":"کوردی";render();}
+document.getElementById("lang").addEventListener("click",()=>{language=language==="ku"?"en":"ku";setLang();});search.addEventListener("input",render);document.getElementById("year").textContent=new Date().getFullYear();render();
+</script>
+</body></html>
